@@ -159,7 +159,7 @@ CMD ["php-fpm"]
 
 
 # --- nginx ------------------------------------------------------------------
-FROM nginx:1.27-alpine AS nginx
+FROM nginx:1.30.7-alpine AS nginx
 
 COPY docker/nginx/conf.d/nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=php /var/www/dzsowda/public /var/www/dzsowda/public
